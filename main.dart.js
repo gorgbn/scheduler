@@ -39489,7 +39489,7 @@ M6:function M6(a,b,c){this.c=a
 this.d=b
 this.a=c},
 abQ:function abQ(){var _=this
-_.e=_.d=0.6
+_.e=_.d=0.8
 _.f=0
 _.r=!1
 _.c=_.a=null},
@@ -138136,18 +138136,19 @@ if(!(a==="Add unavailable members"&&!r.x2))s=a==="Remove members"&&!r.to
 else s=!0
 if(s){r.c.R(t.q).f.ar(B.IX)
 return}r.P(new A.b_X(r,a))},
-awT(){var s,r=this,q=null,p=t.p,o=A.b([],p)
-if(!r.ch&&r.RG){if(r.jZ()){s=A.dQ(8)
-s=new A.dt(B.uw,q,A.hx(B.un,1),s,q,q,B.ax)}else s=q
-p=A.b([A.dn(q,A.cE(q,q,q,q,A.eI(B.l8,r.jZ()?B.nX:q,q,q),q,q,q,r.gaRb(),q,q,q,q,"add/remove Roles to/from calendar",q),B.r,q,q,s,q,q,q,q,q,q,q,q)],p)
-if(r.jZ())p.push(B.a7h)
-o.push(A.cs(p,B.p,B.l,B.U))}if(r.to)o.push(A.cE(q,q,q,q,A.eI(B.w8,r.CW?B.y:q,q,q),q,q,q,new A.aSg(r),q,q,q,q,"Remove Members Mode",q))
-p=r.fr?"Role before name":"Role after name"
-o.push(A.cE(q,q,q,q,B.U0,q,q,q,r.jZ()?q:new A.aSh(r),q,q,q,q,p,q))
-o.push(A.cE(q,q,q,q,B.TC,q,q,q,r.p4.length!==0?r.gaSX():q,q,q,q,q,"Undo last change",q))
-o.push(A.cE(q,q,q,q,B.TW,q,q,q,r.gaRd(),q,q,q,q,"Calendar day height",q))
-o.push(A.cE(q,q,q,q,B.Tf,q,q,q,new A.aSi(r),q,q,q,q,"Clear calendar",q))
-return o},
+awT(){var s,r,q=this,p=null,o=t.p,n=A.b([],o)
+if(q.RG){if(q.jZ()){s=A.dQ(8)
+s=new A.dt(B.uw,p,A.hx(B.un,1),s,p,p,B.ax)}else s=p
+r=A.eI(B.l8,!q.ch&&q.jZ()?B.nX:p,p,p)
+o=A.b([A.dn(p,A.cE(p,p,p,p,r,p,p,p,q.ch?p:q.gaRb(),p,p,p,p,"add/remove Roles to/from calendar",p),B.r,p,p,s,p,p,p,p,p,p,p,p)],o)
+if(q.jZ())o.push(B.a7h)
+n.push(A.cs(o,B.p,B.l,B.U))}if(q.to)n.push(A.cE(p,p,p,p,A.eI(B.w8,q.CW?B.y:p,p,p),p,p,p,new A.aSg(q),p,p,p,p,"Remove Members Mode",p))
+o=q.fr?"Role before name":"Role after name"
+n.push(A.cE(p,p,p,p,B.U0,p,p,p,q.jZ()?p:new A.aSh(q),p,p,p,p,o,p))
+n.push(A.cE(p,p,p,p,B.TC,p,p,p,q.p4.length!==0?q.gaSX():p,p,p,p,p,"Undo last change",p))
+n.push(A.cE(p,p,p,p,B.TW,p,p,p,q.gaRd(),p,p,p,p,"Calendar day height",p))
+n.push(A.cE(p,p,p,p,B.Tf,p,p,p,new A.aSi(q),p,p,p,p,"Clear calendar",p))
+return n},
 a4k(){var s,r,q,p,o=this,n=null,m="No Role Assignment",l=o.W5(o.c1),k=t.N,j=A.cG([m],k)
 j.J(0,l)
 if(o.gc7().d.c)j.u(0,"MANAGE_ROLES")
